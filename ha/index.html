@@ -127,6 +127,18 @@ footer a{text-decoration:none;font-weight:600;color:#33404c}
 }
 @media (max-height:620px){ .carte{position:relative;top:auto} }
 @media (max-width:560px){ .profils,.pourquoi{grid-template-columns:1fr} .btnC{display:none} .hero{padding-top:46px} .bloc{padding:64px 0} .wa span{display:none} .marque small{display:none} }
+
+.vpBloc{padding:70px 0 30px}
+.vpBloc .vpEntete{text-align:center;max-width:760px;margin:0 auto 30px;padding:0 16px}
+.vpBloc h2{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:800;font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.025em;margin:12px 0 0}
+.vpBloc h2 em{font-style:normal;color:var(--vpAccent)}
+.vpCadre{width:min(1040px,100% - 32px);margin:0 auto;border-radius:24px;overflow:hidden;background:#0b1620;box-shadow:0 30px 70px #0b1f2f40}
+.vpCadre video{display:block;width:100%;height:auto;background:#0b1620}
+.vpCadre .vpV{display:none}
+@media (max-width:700px){
+  .vpCadre{width:min(420px,100% - 32px);border-radius:20px}
+  .vpCadre .vpH{display:none} .vpCadre .vpV{display:block}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "GWANI JARI", "operatingSystem": "Windows, macOS, Android", "applicationCategory": "BusinessApplication", "description": "Akwatin kuɗi, kayayyaki, abokan ciniki, lissafin SYSCOHADA, albashi da takardu: komai a manhaja ɗaya, mai sauƙi, da CFA, ko babu intanet. Windows, Mac da Android. Lasisi na dindindin, babu biyan wata-wata.", "url": "https://gwanijari.com/ha/", "publisher": {"@type": "Organization", "name": "TAMTUI"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ana buƙatar intanet?", "acceptedAnswer": {"@type": "Answer", "text": "A'a. Manhajar tana aiki gaba ɗaya ba tare da intanet ba. Ana amfani da intanet ne kawai, idan akwai, don karɓar sabuntawa."}}, {"@type": "Question", "name": "A kan wane na'ura?", "acceptedAnswer": {"@type": "Answer", "text": "A kan kwamfuta ta Windows ko Mac, tare da manhajar Android don sayarwa daga waya."}}, {"@type": "Question", "name": "Da wane harshe?", "acceptedAnswer": {"@type": "Answer", "text": "Faransanci, Turanci da Hausa. Kowane mai amfani yana zaɓar harshensa."}}, {"@type": "Question", "name": "Nawa ne farashi?", "acceptedAnswer": {"@type": "Answer", "text": "Farashin ya dogara da bugu, sassa da yawan kwamfutoci. Ana bayarwa bisa ƙiyasi, kyauta kuma babu alƙawari. Ana biyan lasisi sau ɗaya: babu biyan wata-wata."}}, {"@type": "Question", "name": "Zan iya gwadawa kafin saya?", "acceptedAnswer": {"@type": "Answer", "text": "Eh: gwaji kyauta na wata ɗaya yana farawa da zarar kun shigar da manhajar, da duk ayyukan bugun GESTION."}}, {"@type": "Question", "name": "Adadina suna da tsaro?", "acceptedAnswer": {"@type": "Answer", "text": "Suna zama a kwamfutarku, ba a intanet ba. Manhajar tana yin ajiya da kanta; kowane mai amfani yana da lambarsa da ikonsa."}}]}</script>
@@ -152,6 +164,14 @@ footer a{text-decoration:none;font-weight:600;color:#33404c}
   o.forEach((b, k) => b.addEventListener("click", () => { voir(k); suite(); })); suite(); })();</script>
   </div>
 </div></section>
+<!-- video-pub -->
+<section class="vpBloc" id="video" style="--vpAccent:#fb8d1a"><div class="vpEntete"><span class="surtitre">Bidiyo</span><h2>Gano GWANI JARI <em>cikin minti 1</em></h2></div>
+  <div class="vpCadre">
+    <video class="vpH" controls playsinline preload="none" poster="../assets/video/GWANI-JARI-affiche-horizontal-HA.jpg" width="1280" height="720"><source src="../assets/video/GWANI-JARI-publicite-horizontal-HA.mp4" type="video/mp4"></video>
+    <video class="vpV" controls playsinline preload="none" poster="../assets/video/GWANI-JARI-affiche-vertical-HA.jpg" width="720" height="1280"><source src="../assets/video/GWANI-JARI-publicite-vertical-HA.mp4" type="video/mp4"></video>
+  </div>
+</section>
+<!-- /video-pub -->
 <section class="chiffres"><div class="cont"><div><b>29</b><span>sassa</span></div><div><b>5</b><span>bugu</span></div><div><b>3</b><span>harsuna</span></div><div><b>0</b><span>biyan wata-wata</span></div></div></section>
 
 <section class="bloc" id="fonctions"><div class="cont">
